@@ -8,7 +8,17 @@
 
 在理性的框架之外，留有一处感性的自留地。也希望遇见频率相近的同行者：有自己坚定的内核，不随波逐流；对生活抱有热忱，但不浮躁。
 
-这个账号主要存放相关的工程与原型，多数仓库暂时是私有的。
+---
+
+Curator and creative developer, and a designer of cultural narrative structures. Based in Beijing.
+
+A traveler in curation and creativity. I have led large-scale exhibitions and cultural projects, and I keep looking for new possibilities between digital content and artistic storytelling. I weave complex resources and ideas into visible form, so creativity can actually take shape, and everyday life stays full of inspiration.
+
+I work with immersive exhibitions, and at the meeting point of creative education, urban exploration, and virtual exhibition engines. I am building a structured immersive spatial system across exhibitions, stages, and cultural platforms, bringing together narrative, structure, and the logic of human experience.
+
+Beyond the framework of reason, I keep a private plot of feeling. I also hope to meet fellow travelers of a kindred frequency: people with a firm inner core, who do not drift with the current; who are passionate about life, but not restless.
+
+This account mainly holds related engineering work and prototypes. Most repositories are private for now.
 
 - [Instagram](https://www.instagram.com/imagination_codex/)
 - [数字名片](https://bonjour.bio/bdqgwt)
