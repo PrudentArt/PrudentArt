@@ -1,10 +1,14 @@
-- 👋 Hi, I’m @PrudentArt
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# 崔朗珹
 
-<!---
-PrudentArt/PrudentArt is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+策展人与创意开发者，文化叙事结构设计师。现居北京。
+
+策展与创意的行者。曾主持大型会展与文化项目，也在数字内容与艺术叙事之间不断探寻新的可能。擅长将复杂的资源与想法编织成可见的形态，让创意真正落地，亦让日常充盈灵感。
+
+我关注沉浸式展览，以及创意教育、城市探索与虚拟展演的交汇。正在构建一套横跨展览、舞台与文化平台的结构化沉浸式空间系统，把叙事、结构与人的体验逻辑编织在一起。
+
+在理性的框架之外，留有一处感性的自留地。也希望遇见频率相近的同行者：有自己坚定的内核，不随波逐流；对生活抱有热忱，但不浮躁。
+
+这个账号主要存放相关的工程与原型，多数仓库暂时是私有的。
+
+- [Instagram](https://www.instagram.com/imagination_codex/)
+- [数字名片](https://bonjour.bio/bdqgwt)
